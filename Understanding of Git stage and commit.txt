@@ -1,0 +1,6 @@
+About GIT and GitHub:
+git init -> used to initialized git in to the folder to make it a repo.
+
+git add <filename> ->used to stage a file. meaning if i create a file add text and stage it, it store the current version which is passed to the next commit but if i make any changes again but not staged it It will not stored the 2nd changes and commit the 1st version
+
+git commit -m "message" ->It Like a checkpoint for the code.
